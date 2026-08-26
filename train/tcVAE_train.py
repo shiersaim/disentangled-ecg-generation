@@ -1,9 +1,14 @@
 """Train tcVAE models with shared data preparation and multi-run support."""
 
+import os
 import sys
+
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 import torch
-import os, numpy as np, yaml, matplotlib
+import numpy as np
+import yaml
+import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from torch.utils.data import DataLoader, Subset

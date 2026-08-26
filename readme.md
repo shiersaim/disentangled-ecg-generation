@@ -171,6 +171,14 @@ Fidelity and diversity are evaluated via an SVM-based Fake-Train/Fake-Test proto
 
 ---
 
+## Citation
+
+If you use this code, please cite this software repository using the metadata
+in [`CITATION.cff`](CITATION.cff). Citation details for the associated paper
+will be added once its final bibliographic information is available.
+
+---
+
 ## License
 
 The original code in this repository is released under the [MIT License](LICENSE).

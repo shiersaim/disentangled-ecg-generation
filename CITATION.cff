@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this software repository."
+title: "Disentangled Conditional Generation of ECG Signals with Interpretable Latent Factors"
+authors:
+  - family-names: Xiao
+    given-names: Rong
+repository-code: "https://github.com/shiersaim/disentangled-ecg-generation"
+license: MIT
+version: "1.0.0"
+date-released: 2026-08-26
