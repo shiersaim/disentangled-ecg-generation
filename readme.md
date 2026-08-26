@@ -172,4 +172,8 @@ Fidelity and diversity are evaluated via an SVM-based Fake-Train/Fake-Test proto
 
 ## License
 
-To be specified upon acceptance.
+The original code in this repository is released under the [MIT License](LICENSE).
+Third-party components, including the adapted SSSD-ECG and conditional WaveGAN*
+baseline code, remain subject to their respective license terms and attribution
+notices. The ECG datasets are not redistributed; users must comply with the
+applicable terms of their original providers.
