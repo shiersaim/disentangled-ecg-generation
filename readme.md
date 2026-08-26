@@ -57,26 +57,27 @@ We propose a two-stage ECG modeling framework that combines disentangled represe
 
 ## Requirements
 
-```
-Python >= 3.8
-torch >= 1.12
-numpy
-pandas
-scikit-learn
-matplotlib
-seaborn
-neurokit2
-tqdm
-pyyaml
-joblib
-openpyxl
-```
+### Validated environment
 
-Install dependencies:
+The reported experiments were run on Windows with the following environment:
+
+- Python 3.8.16
+- PyTorch 1.9.1 with CUDA 11.1 (`torch==1.9.1+cu111`)
+- cuDNN 8.0.5
+- NVIDIA GeForce RTX 3090 (24 GB)
+- NVIDIA driver 576.28
+
+Create the environment and install the pinned dependencies:
 
 ```bash
+conda create -n tcvae python=3.8.16
+conda activate tcvae
 pip install -r requirements.txt
 ```
+
+An NVIDIA GPU is recommended for model training. The CUDA-enabled PyTorch
+wheel is resolved through the PyTorch package index specified in
+`requirements.txt`.
 
 ---
 
