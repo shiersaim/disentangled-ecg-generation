@@ -1,0 +1,52 @@
+outputs_flow/
+outputs_model/
+
+results/middle_results/
+
+# Local artifacts for revision-specific clinical-metric analyses.
+revision_experiments/clinical_metric_exploration/outputs/
+revision_experiments/clinical_metric_exploration/local_data/
+revision_experiments/clinical_metric_exploration/checkpoints/
+revision_experiments/clinical_metric_exploration/**/*.pt
+revision_experiments/clinical_metric_exploration/**/*.pth
+revision_experiments/clinical_metric_exploration/**/*.ckpt
+revision_experiments/clinical_metric_exploration/**/*.npz
+revision_experiments/clinical_metric_exploration/**/*.npy
+revision_experiments/clinical_metric_exploration/**/*.joblib
+
+# Local artifacts for revision-specific flow-semantic analyses.
+revision_experiments/flow_semantic_preservation/outputs/
+revision_experiments/flow_semantic_preservation/local_data/
+revision_experiments/flow_semantic_preservation/checkpoints/
+revision_experiments/flow_semantic_preservation/**/*.pt
+revision_experiments/flow_semantic_preservation/**/*.pth
+revision_experiments/flow_semantic_preservation/**/*.ckpt
+revision_experiments/flow_semantic_preservation/**/*.npz
+revision_experiments/flow_semantic_preservation/**/*.npy
+revision_experiments/flow_semantic_preservation/**/*.joblib
+
+# Local artifacts for conditional WaveGAN baseline experiments.
+revision_experiments/generative_baseline_comparison/waveGAN/checkpoints/
+revision_experiments/generative_baseline_comparison/waveGAN/samples/
+revision_experiments/generative_baseline_comparison/waveGAN/outputs/
+revision_experiments/generative_baseline_comparison/waveGAN/**/*_cache/
+revision_experiments/generative_baseline_comparison/waveGAN/**/*_results/
+revision_experiments/generative_baseline_comparison/waveGAN/**/*.pt
+revision_experiments/generative_baseline_comparison/waveGAN/**/*.pth
+revision_experiments/generative_baseline_comparison/waveGAN/**/*.ckpt
+revision_experiments/generative_baseline_comparison/waveGAN/**/*.npz
+revision_experiments/generative_baseline_comparison/waveGAN/**/*.npy
+revision_experiments/generative_baseline_comparison/waveGAN/**/*.joblib
+revision_experiments/generative_baseline_comparison/waveGAN/**/*.jsonl
+
+# Local artifacts and exploratory materials for the SSSD-ECG diffusion baseline.
+revision_experiments/generative_baseline_comparison/diffusion/note/
+revision_experiments/generative_baseline_comparison/diffusion/sssd_eval_results/
+revision_experiments/generative_baseline_comparison/diffusion/outputs/
+revision_experiments/generative_baseline_comparison/diffusion/**/*.npz
+revision_experiments/generative_baseline_comparison/diffusion/**/*.npy
+revision_experiments/generative_baseline_comparison/diffusion/**/*.pt
+revision_experiments/generative_baseline_comparison/diffusion/**/*.pth
+revision_experiments/generative_baseline_comparison/diffusion/**/*.ckpt
+revision_experiments/generative_baseline_comparison/diffusion/**/*.joblib
+revision_experiments/generative_baseline_comparison/diffusion/**/*_report.csv

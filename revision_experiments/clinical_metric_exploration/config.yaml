@@ -1,0 +1,34 @@
+project:
+  name: "Clinical metric exploration"
+  seed: 42
+
+# Paths relative to this file are supported. Set the external data and
+# checkpoint locations in a local configuration before running the analysis.
+paths:
+  source_root: "../.."
+  model_dir: "/path/to/tcvae_run"
+  segments_dir: "/path/to/ptbxl_eval_segments"
+  metadata_csv: "/path/to/ptbxl_eval_segments/segments_metadata.csv"
+  feature_csv: "/path/to/ecgdeli_features.csv"
+  output_dir: "outputs/ecgdeli_st_elev_i"
+
+feature:
+  column: "ST_Elev_I"
+  iqr_column: "ST_Elev_I_iqr"
+  count_column: "ST_Elev_I_count"
+  source: "PTB-XL+ ECGdeli"
+  definition: "Continuous lead-I ST elevation/depression estimated from multiple Gaussian fits"
+  unit: "mV"
+  minimum_feature_count: 1
+
+inference:
+  device: "auto"
+  batch_size: 512
+  record_aggregation: "median"
+  expected_latent_dim: 8
+
+statistics:
+  bootstrap_iterations: 2000
+  confidence_level: 0.95
+  fdr_alpha: 0.05
+  plot_bins: 10

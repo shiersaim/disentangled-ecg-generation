@@ -1,0 +1,12 @@
+torch>=1.12.0
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+neurokit2
+tqdm
+pyyaml
+joblib
+openpyxl
+scipy

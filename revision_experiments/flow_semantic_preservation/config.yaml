@@ -1,0 +1,41 @@
+# Paths relative to this file are supported. Set external model and data paths
+# in a local configuration before running the analysis.
+project_root: "../.."
+tcvae_run_dir: "PLEASE_SET_TCVAE_RUN_DIR"
+flow_checkpoint: "PLEASE_SET_FLOW_CHECKPOINT"
+dataset_paths:
+  - "PLEASE_SET_EVALUATION_DATASET_DIR"
+
+output_dir: "outputs/flow_semantic_preservation"
+dataset_use: eval
+split_frac: 0.8
+
+classes: [0, 1, 2, 3, 4]
+latent_dim: 8
+label_dim: 6
+
+flow:
+  n_coupling: 5
+  hidden: 128
+  strict_load: true
+
+sampling:
+  n_per_class: 2000
+  batch_size: 512
+  max_attempt_factor: 5
+  pure_one_hot_only: true
+  seed: 42
+  device: cuda
+
+morphology:
+  names: [R_height, T_height]
+  sampling_rate_hz: 250
+  callable: null
+  smooth_ms: 12
+  min_r_snr: 2.5
+
+metrics:
+  n_bins: 11
+  min_valid_per_class: 200
+  run_L1: true
+  run_L2: false
