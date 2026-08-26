@@ -17,7 +17,7 @@ objective or training procedure differs.
 Supply one or more training-data directories, then run:
 
 ```bash
-python revision_experiments/vae_comparison/run_vae_comparison.py \
+python supplementary_experiments/vae_comparison/run_vae_comparison.py \
   --train-data /path/to/training_segments_1 /path/to/training_segments_2
 ```
 
