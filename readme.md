@@ -2,8 +2,6 @@
 
 This repository contains the implementation and supplementary analyses for “Disentangled Conditional Generation of ECG Signals with Interpretable Latent Factors,” accepted by Computer Methods and Programs in Biomedicine.
 
-**Revision update (July 2026).** In addition to the main framework and its original evaluation pipeline, this repository includes supplementary analyses and benchmarks added during revision. These are organized under `revision_experiments/`, including VAE comparison experiments, clinical-metric association analyses, flow-semantic validation, and generative baseline comparisons.
-
 ---
 
 ## Overview
@@ -42,7 +40,7 @@ We propose a two-stage ECG modeling framework that combines disentangled represe
 ├── train/
 │   ├── tcVAE_train.py     # Stage 1: β-TCVAE training
 │   └── flow_train.py      # Stage 2: conditional flow training
-├── revision_experiments/
+├── supplementary_experiments/
 │   ├── vae_comparison/                 # Stage-1 VAE baseline comparisons
 │   ├── clinical_metric_exploration/    # Latent–clinical metric association analyses
 │   ├── flow_semantic_preservation/     # Flow semantic-preservation analyses
